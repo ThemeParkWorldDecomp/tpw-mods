@@ -86,3 +86,11 @@ tpw_add_mod_test(entertainer-second-acts NAME entertainer_second_acts SOURCES te
 # disc (mod.json's "content", the data folder's assets/ps2); the ps2_characters hook draws them in the sprites' place.
 # Display only.
 tpw_add_mod(ps2-characters SOURCES ps2_characters.cpp)
+
+# Unlimited staff: a job goes on offering people for hire past the original's limit of staff in the park (the
+# unlimited_staff hook).
+tpw_add_mod(unlimited-staff SOURCES unlimited_staff.cpp)
+tpw_add_mod_test(unlimited-staff NAME unlimited_staff SOURCES tests/test_unlimited_staff.cpp
+                 GAME game/people/StaffDB.cpp
+                 KEEP __ZN8CStaffDB15CountStaffTypesEv    # CStaffDB::CountStaffTypes()
+                      __ZN8CStaffDB10EnforceCapEv)        # CStaffDB::EnforceCap()

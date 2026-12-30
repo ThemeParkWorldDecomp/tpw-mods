@@ -1,0 +1,14 @@
+{
+  "id": "unlimited-staff",
+  "name": "Unlimited staff",
+  "category": "Gameplay",
+  "version": "1.0.0",
+  "author": "CornyDonkeh",
+  "license": "GPL-3.0-or-later",
+  "summary": "Hire as many staff as you like, with no limit per job.",
+  "text": "Hire as many cleaners (janitors), mechanics, entertainers, guards and scientists (researchers) as you like. In the original a job stops offering people once the park has 30 cleaners, 15 mechanics, 30 entertainers, 15 guards or 10 scientists. Everyone still has to be paid. Turned off again, the staff you have stay, and the original's limits are back for hiring. Not in online parks.",
+  "editions": ["US", "European", "Gold"],
+  "conflicts": [],
+  "changes_saves": false,
+  "hooks": ["unlimited_staff"]
+}
