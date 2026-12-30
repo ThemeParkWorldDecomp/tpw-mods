@@ -33,6 +33,7 @@ a mod shows all it does. Each mod names its group in its mod.json (`category`, s
 | [Quick-fire staff](quick-fire-staff/README.md) | Fire a worker with one click in the All Staff list. The game does not ask if you are sure. | US, European, Gold | Unchanged |
 | [Admission price guide](admission-guide/README.md) | The ticket price screen shows which prices your visitors find cheap, fair or too high. | US, European, Gold | Unchanged |
 | [Pinned visitor inspector](guest-inspector/README.md) | Ctrl-click a visitor to follow them, with their cash, happiness and needs on the screen. | US, European, Gold | Unchanged |
+| [Cheat menu (F10)](cheat-menu/README.md) | F10 opens a menu with the game's own cheats as buttons, and one that calls up to 500 visitors. | US, European, Gold | Unchanged |
 
 tpw-port carries this repository as a submodule at mods/ and builds every mod in it into the launcher. The launcher's
 Mods button lists them, each with a switch, and every one is off until the player turns it on. A build without mods/

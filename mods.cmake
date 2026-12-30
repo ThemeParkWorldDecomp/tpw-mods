@@ -200,3 +200,44 @@ tpw_add_mod_test(guest-inspector NAME guest_inspector SOURCES tests/test_guest_i
                       _gClickNoThing3
                       _gClickNoThing5
                       _gClickNoThing6)
+
+# Cheat menu: F10 opens a panel for the game's own cheats, with a button for each that does something (the cheat_menu
+# hook). The test presses the keys and the buttons with the mod off and on.
+tpw_add_mod(cheat-menu SOURCES cheat_menu.cpp)
+tpw_add_mod_test(cheat-menu NAME cheat_menu SOURCES tests/test_cheat_menu.cpp
+                 GAME game/ui/CheatMenu.cpp game/ui/ui_main.cpp game/ui/CoolRect.cpp game/ui/CoolRegion.cpp
+                 KEEP __Z14CheatMenuInputiii
+                      __Z17Engine_GameWinMsgP15InterfaceWindowiii
+                      __Z22UIMain_DefaultPanelMsgP15InterfaceWindowiii
+                      __Z17UIMain_CheckPanelv
+                      _gGameWinCameraOn
+                      _gGameWinCameraOnGuard
+                      _gGameWinCheat
+                      _gGameWinCheatGuard
+                      _gGameWinPointerIn
+                      _gGameWinPressTicks
+                      _gGameWinPressTicksGuard
+                      _gGameWinPressX
+                      _gGameWinPressY
+                      _gGameWinRightDown
+                      _gGameWinRightDownGuard
+                      _gGameWinWordC34
+                      _gGameWinWordC38
+                      _gRideHighlightKeep
+                      __ZN10CoolRegionD1Ev
+                      __ZN10CoolRegion5ShiftEss
+                      __ZN10CoolRegion6AdjustEssss
+                      __ZN10CoolRegion6MiddleEPsS0_
+                      __ZN10CoolRegion7PointInEss
+                      __ZN10CoolRegioneqERS_
+                      __ZN8CoolRectC1Ev
+                      __ZN8CoolRectC1Essss
+                      __ZN8CoolRectD1Ev
+                      __ZN8CoolRect3SetEssss
+                      __ZN8CoolRect3GetEPsS0_S0_S0_
+                      __ZN8CoolRect5ShiftEss
+                      __ZN8CoolRect6AdjustEssss
+                      __ZN8CoolRect6MiddleEPsS0_
+                      __ZN8CoolRect7GetDimsEPsS0_
+                      __ZN8CoolRect7PointInEss
+                      __ZN8CoolRect14RectIntersectsEPS_)

@@ -1,0 +1,14 @@
+{
+  "id": "cheat-menu",
+  "name": "Cheat menu (F10)",
+  "category": "Gameplay",
+  "version": "1.0.0",
+  "author": "CornyDonkeh",
+  "license": "GPL-3.0-or-later",
+  "summary": "The game's own cheats as buttons, in one menu that F10 opens.",
+  "text": "Press F10 in a park to open or close the menu: money, people, park, weather, golden tickets and events. Opening it changes nothing. Enable the built-in cheats at the top first; they stay on in that park's saved games. Tickets work without that, and stay yours in all your parks. The bankruptcy scene ends the park. The menu also calls up to 500 visitors at once, to the game's limit of 1500. Not in online parks. Needs a keyboard. In English.",
+  "editions": ["US", "European", "Gold"],
+  "conflicts": [],
+  "changes_saves": false,
+  "hooks": ["cheat_menu"]
+}
