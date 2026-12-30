@@ -177,3 +177,26 @@ tpw_add_mod_test(admission-guide NAME admission_guide SOURCES tests/test_admissi
                       __ZN8CoolRect7GetDimsEPsS0_
                       __ZN8CoolRect7PointInEss
                       __ZN8CoolRect14RectIntersectsEPS_)
+
+# Pinned visitor inspector: Ctrl and a click on a visitor follows them, with their figures on the screen (the
+# guest_inspector hook). The test clicks on visitors in the park with the mod off and on.
+tpw_add_mod(guest-inspector SOURCES guest_inspector.cpp)
+tpw_add_mod_test(guest-inspector NAME guest_inspector SOURCES tests/test_guest_inspector.cpp
+                 GAME game/ui/GuestInspector.cpp game/ui/ui_main.cpp
+                 KEEP __Z19GuestInspectorClickP6CThing
+                      __Z17FollowPinnedGuestv
+                      __Z16PinnedGuestLinesv
+                      __Z16PinnedGuestLinesB5cxx11v   # the same function as Linux's C++ library names it
+                      __Z12ContextMousei
+                      __Z17ContextMouseClickv
+                      _gUIPanelWindow
+                      _gGameWindow
+                      _gFirstPersonWindow
+                      _gGameWinWordC34
+                      _gGameWinWordC38
+                      _gRideHighlightKeep
+                      _gClickNoCell
+                      _gClickNoResult
+                      _gClickNoThing3
+                      _gClickNoThing5
+                      _gClickNoThing6)

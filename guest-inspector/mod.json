@@ -1,0 +1,14 @@
+{
+  "id": "guest-inspector",
+  "name": "Pinned visitor inspector",
+  "category": "Gameplay",
+  "version": "1.0.0",
+  "author": "CornyDonkeh",
+  "license": "GPL-3.0-or-later",
+  "summary": "Ctrl-click a visitor to follow them, with their needs on screen.",
+  "text": "Hold Ctrl and click a visitor: the camera follows them, and a panel at the right of the screen shows what they are doing, their cash, happiness and needs as they change. Hold Shift too to keep the camera free. Ctrl-click the same visitor to close the panel. It is hidden while a panel of the game is open, and closes by itself when the visitor leaves the park. Needs a keyboard. The panel is in English.",
+  "editions": ["US", "European", "Gold"],
+  "conflicts": [],
+  "changes_saves": false,
+  "hooks": ["guest_inspector"]
+}
