@@ -1,0 +1,14 @@
+{
+  "id": "admission-guide",
+  "name": "Admission price guide",
+  "category": "Gameplay",
+  "version": "1.0.0",
+  "author": "CornyDonkeh",
+  "license": "GPL-3.0-or-later",
+  "summary": "Shows which ticket prices your visitors find cheap, fair or too high.",
+  "text": "Adds a small table to the ticket price screen at the park gate: the ideal price for your park as it is now, and which prices are cheap, reasonable, expensive or too high. It follows the park as you build. Visitors differ a little, so the prices are typical ones. It only shows them: you still set the price.",
+  "editions": ["US", "European", "Gold"],
+  "conflicts": [],
+  "changes_saves": false,
+  "hooks": ["admission_guide"]
+}

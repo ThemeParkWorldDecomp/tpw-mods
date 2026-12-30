@@ -141,3 +141,39 @@ tpw_add_mod_test(quick-fire-staff NAME quick_fire_staff SOURCES tests/test_quick
                       __ZN8CoolRect7GetDimsEPsS0_
                       __ZN8CoolRect7PointInEss
                       __ZN8CoolRect14RectIntersectsEPS_)
+
+# Admission price guide: the park gate's ticket panel shows what visitors think of each ticket price (the
+# admission_guide hook). The test builds the panel with the mod off and on, and holds the guide's prices against the
+# game's own visitor.
+tpw_add_mod(admission-guide SOURCES admission_guide.cpp)
+tpw_add_mod_test(admission-guide NAME admission_guide SOURCES tests/test_admission_guide.cpp
+                 GAME game/ui/ui_entryPricePanel.cpp game/ui/AdmissionGuide.cpp game/people/PersonQueue.cpp
+                      game/ui/CoolRect.cpp game/ui/CoolRegion.cpp
+                 KEEP __Z18EntryPricePanelMsgP15InterfaceWindowiii
+                      __Z21CreateEntryPricePanelv
+                      __Z21RemoveEntryPricePanelv
+                      __Z23EntryPricePanelTitleMsgP15InterfaceWindowiii
+                      _gEntryPriceClosed
+                      _gEntryPriceFee
+                      _gEntryPriceScript
+                      __Z17AdmissionBandsForjj
+                      __Z19BuildAdmissionGuideP15InterfaceWindow
+                      __Z21RefreshAdmissionGuideP15InterfaceWindow
+                      __ZN7CPerson20FeelingAboutEntryFeeEv
+                      __ZN10CoolRegionD1Ev
+                      __ZN10CoolRegion5ShiftEss
+                      __ZN10CoolRegion6AdjustEssss
+                      __ZN10CoolRegion6MiddleEPsS0_
+                      __ZN10CoolRegion7PointInEss
+                      __ZN10CoolRegioneqERS_
+                      __ZN8CoolRectC1Ev
+                      __ZN8CoolRectC1Essss
+                      __ZN8CoolRectD1Ev
+                      __ZN8CoolRect3SetEssss
+                      __ZN8CoolRect3GetEPsS0_S0_S0_
+                      __ZN8CoolRect5ShiftEss
+                      __ZN8CoolRect6AdjustEssss
+                      __ZN8CoolRect6MiddleEPsS0_
+                      __ZN8CoolRect7GetDimsEPsS0_
+                      __ZN8CoolRect7PointInEss
+                      __ZN8CoolRect14RectIntersectsEPS_)
