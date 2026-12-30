@@ -30,6 +30,7 @@ a mod shows all it does. Each mod names its group in its mod.json (`category`, s
 | [Patrolling staff can cross bridges](staff-cross-bridges/README.md) | Staff walking their rounds can cross a footbridge, like the bridge over the stream in the Lost Kingdom, not only when sent to a job on the other side. | US, European, Gold | Unchanged |
 | [Better land buying](better-land-buying/README.md) | Land can be bought across rivers, lakes and rocks inside the park's grounds, and a strip one square wide by itself; land a purchase closes in stays unbought, with its fence, until you buy it, and you pay only for the land you can build on. | US, European, Gold | Changed: land it left unbought inside the fence stops the original buying land |
 | [Unlimited staff](unlimited-staff/README.md) | Hire as many cleaners, mechanics, entertainers, guards and scientists as you like, with no limit per job. | US, European, Gold | Unchanged |
+| [Quick-fire staff](quick-fire-staff/README.md) | Fire a worker with one click in the All Staff list. The game does not ask if you are sure. | US, European, Gold | Unchanged |
 
 tpw-port carries this repository as a submodule at mods/ and builds every mod in it into the launcher. The launcher's
 Mods button lists them, each with a switch, and every one is off until the player turns it on. A build without mods/

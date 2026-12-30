@@ -1,0 +1,14 @@
+{
+  "id": "quick-fire-staff",
+  "name": "Quick-fire staff",
+  "category": "Gameplay",
+  "version": "1.0.0",
+  "author": "CornyDonkeh",
+  "license": "GPL-3.0-or-later",
+  "summary": "Fire a worker with one click in the All Staff list, with no question.",
+  "text": "Puts a fire button beside every worker in the All Staff list. One click fires that worker at once: the game does not ask if you are sure, and it cannot be undone. The list stays open. The worker still gets the last wage.",
+  "editions": ["US", "European", "Gold"],
+  "conflicts": [],
+  "changes_saves": false,
+  "hooks": ["quick_fire_staff"]
+}

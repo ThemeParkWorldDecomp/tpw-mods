@@ -94,3 +94,50 @@ tpw_add_mod_test(unlimited-staff NAME unlimited_staff SOURCES tests/test_unlimit
                  GAME game/people/StaffDB.cpp
                  KEEP __ZN8CStaffDB15CountStaffTypesEv    # CStaffDB::CountStaffTypes()
                       __ZN8CStaffDB10EnforceCapEv)        # CStaffDB::EnforceCap()
+
+# Quick-fire staff: a boot beside every worker in the All Staff panel fires that worker at once (the quick_fire_staff
+# hook). The test runs the panel's own row and click functions over the game's own list control.
+tpw_add_mod(quick-fire-staff SOURCES quick_fire_staff.cpp)
+tpw_add_mod_test(quick-fire-staff NAME quick_fire_staff SOURCES tests/test_quick_fire_staff.cpp
+                 GAME game/ui/ui_allStaffPanel.cpp game/ui/QuickFireStaff.cpp game/ui/InterfaceListControl2.cpp
+                      game/ui/CoolRect.cpp game/ui/CoolRegion.cpp
+                 KEEP __Z16AllStaffLCFormatv
+                      __Z20AllStaffLCPostFormatP15InterfaceWindow
+                      __Z22AllStaffPanelLCHandlerP15InterfaceWindowiii
+                      _gStaffListFont
+                      _gStaffListFormat
+                      __Z11AddFireBootP15InterfaceWindow
+                      __Z15FireBootMessageP21InterfaceListControl2iiiPi
+                      __ZN21InterfaceListControl212AdvanceIndexEiPi
+                      __ZN21InterfaceListControl213AllocNewBlockEi
+                      __ZN21InterfaceListControl213FindFreeEntryERiS0_
+                      __ZN21InterfaceListControl213GetColumnTypeEs
+                      __ZN21InterfaceListControl213SetColumnTypeEs10LCDataType
+                      __ZN21InterfaceListControl213UpdateDisplayEv
+                      __ZN21InterfaceListControl214ChangeCurEntryEi
+                      __ZN21InterfaceListControl215GetIndexedEntryEi
+                      __ZN21InterfaceListControl215SetColumnFormatEiP15InterfaceWindow
+                      __ZN21InterfaceListControl219SetColumnFormatsAllEPFP15InterfaceWindowvEPFvS1_E
+                      __ZN21InterfaceListControl222ShouldIInsertEntryHereEP6LCWordS1_
+                      __ZN21InterfaceListControl27AddItemEP6LCWordiii
+                      __ZN21InterfaceListControl27GetDataEiPi
+                      __ZN21InterfaceListControl210RemoveItemEi
+                      __ZN21InterfaceListControl214RemoveAllItemsEv
+                      __ZN21InterfaceListControl28RemoveMeEiiii
+                      __ZN10CoolRegionD1Ev
+                      __ZN10CoolRegion5ShiftEss
+                      __ZN10CoolRegion6AdjustEssss
+                      __ZN10CoolRegion6MiddleEPsS0_
+                      __ZN10CoolRegion7PointInEss
+                      __ZN10CoolRegioneqERS_
+                      __ZN8CoolRectC1Ev
+                      __ZN8CoolRectC1Essss
+                      __ZN8CoolRectD1Ev
+                      __ZN8CoolRect3SetEssss
+                      __ZN8CoolRect3GetEPsS0_S0_S0_
+                      __ZN8CoolRect5ShiftEss
+                      __ZN8CoolRect6AdjustEssss
+                      __ZN8CoolRect6MiddleEPsS0_
+                      __ZN8CoolRect7GetDimsEPsS0_
+                      __ZN8CoolRect7PointInEss
+                      __ZN8CoolRect14RectIntersectsEPS_)
