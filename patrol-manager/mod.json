@@ -1,0 +1,14 @@
+{
+  "id": "patrol-manager",
+  "name": "Patrol manager",
+  "category": "Gameplay",
+  "version": "1.0.0",
+  "author": "CornyDonkeh",
+  "license": "GPL-3.0-or-later",
+  "summary": "Draw numbered patrol zones on the park map and send staff to them.",
+  "text": "The park map gets a Patrol manager button. It opens a list of your cleaners (janitors), mechanics, guards or entertainers. Drag on the map to draw a numbered patrol zone, then send as many staff to it as you like. Redraw a zone and everyone in it moves along. Delete it and they roam freely. Double-click a worker to open their panel.",
+  "editions": ["US", "European", "Gold"],
+  "conflicts": [],
+  "changes_saves": false,
+  "hooks": ["patrol_manager"]
+}

@@ -241,3 +241,49 @@ tpw_add_mod_test(cheat-menu NAME cheat_menu SOURCES tests/test_cheat_menu.cpp
                       __ZN8CoolRect7GetDimsEPsS0_
                       __ZN8CoolRect7PointInEss
                       __ZN8CoolRect14RectIntersectsEPS_)
+
+# Patrol manager: numbered patrol zones on the park map, with a list to put staff in them (the patrol_manager hook). The
+# test opens the map and uses the list, the mouse and the keys with the mod off and on.
+tpw_add_mod(patrol-manager SOURCES patrol_manager.cpp)
+tpw_add_mod_test(patrol-manager NAME patrol_manager SOURCES tests/test_patrol_manager.cpp
+                 GAME game/ui/PatrolManager.cpp game/ui/ui_2dmap.cpp game/ui/CoolRect.cpp game/ui/CoolRegion.cpp
+                      bullfrog/Colour.cpp
+                 KEEP __Z17PatrolManagerOpenP15InterfaceWindow
+                      __Z18PatrolManagerCloseP15InterfaceWindow
+                      __Z18PatrolManagerShownv
+                      __Z18PatrolManagerPanelP15InterfaceWindowiii
+                      __Z16PatrolManagerMapP8CUI2DMapP15InterfaceWindowiiif
+                      __Z17PatrolManagerDrawP8CUI2DMapRN3bfl4draw5CDrawE
+                      __ZNK3bfl4draw7CColour17GetFormattedValueERK11TbPixFormat
+                      __ZNK3bfl4draw7CColour17GetFormattedValueERKNS0_13TbMaskRotatesE
+                      __ZNK3bfl4draw13TbMaskRotates15GetRightRotate2Ejj
+                      __ZN8CUI2DMap14CreateMapPanelEv
+                      __ZN8CUI2DMap11MapCallbackEP15InterfaceWindowiii
+                      __ZN8CUI2DMap21MapAreaCallbackResultEP15InterfaceWindowiii
+                      __ZN8CUI2DMap15MapAreaCallbackEP15InterfaceWindowiii
+                      __ZN8CUI2DMap20UpdateAllDrawRelatedEv
+                      __Z19UI_2DMap_CallbackFnP15InterfaceWindowiii
+                      __Z24UI_2DMap_MapAreaCallbackP15InterfaceWindowiii
+                      __ZN12mapcb_callee13WindowSetTextEP15InterfaceWindowPKDs
+                      __ZN15mappanel_callee13NewTextSpriteEv
+                      __Z22UI2DMReturnScaleColouriRKN3bfl4draw7CColourES3_S3_
+                      _gMapPanelScript
+                      _gMapNoThingA
+                      _gMapNoThingB
+                      __ZN10CoolRegionD1Ev
+                      __ZN10CoolRegion5ShiftEss
+                      __ZN10CoolRegion6AdjustEssss
+                      __ZN10CoolRegion6MiddleEPsS0_
+                      __ZN10CoolRegion7PointInEss
+                      __ZN10CoolRegioneqERS_
+                      __ZN8CoolRectC1Ev
+                      __ZN8CoolRectC1Essss
+                      __ZN8CoolRectD1Ev
+                      __ZN8CoolRect3SetEssss
+                      __ZN8CoolRect3GetEPsS0_S0_S0_
+                      __ZN8CoolRect5ShiftEss
+                      __ZN8CoolRect6AdjustEssss
+                      __ZN8CoolRect6MiddleEPsS0_
+                      __ZN8CoolRect7GetDimsEPsS0_
+                      __ZN8CoolRect7PointInEss
+                      __ZN8CoolRect14RectIntersectsEPS_)
